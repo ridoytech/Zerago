@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+html, body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    color: #0A0A0A;
+    background: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display { 
+    font-family: 'Outfit', system-ui, sans-serif; 
+    letter-spacing: -0.01em; 
+}
+
+/* Strict flat design — kill any shadow */
+*, *::before, *::after { 
+    box-shadow: none !important; 
+}
+
+.zerago-eyebrow {
+    color: #0047AD; 
+    font-weight: 600; 
+    letter-spacing: 0.14em;
+    text-transform: uppercase; 
+    font-size: 0.78rem;
+}
+
+::selection { 
+    background: #FCD16A; 
+    color: #0A0A0A; 
+}
+
+/* Accordion */
+.faq-item { 
+    border: 1px solid #E2E8F0; 
+    border-radius: 0.75rem; 
+    padding: 0 1.25rem; 
+    margin-bottom: 0.75rem; 
+}
+
+.faq-item summary {
+    list-style: none; 
+    cursor: pointer;
+    padding: 1.1rem 0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    font-family: 'Outfit', sans-serif; 
+    font-weight: 600; 
+    color: #0A0A0A;
+}
+
+.faq-item summary::-webkit-details-marker { 
+    display: none; 
+}
+
+.faq-item .chev { 
+    transition: transform .25s ease; 
+    color: #0047AD; 
+}
+
+.faq-item[open] .chev { 
+    transform: rotate(180deg); 
+}
+
+.faq-item .answer { 
+    padding: 0 0 1.1rem; 
+    color: #5A6678; 
+    font-size: 0.875rem; 
+    line-height: 1.7; 
+}
+
+/* Service card hover */
+.svc-card { 
+    transition: background-color .25s ease, color .25s ease; 
+}
+
+.svc-card:hover { 
+    background: #0047AD; 
+}
+
+.svc-card:hover h3, .svc-card:hover .svc-desc { 
+    color: #fff; 
+}
+
+.svc-card:hover .svc-learn { 
+    color: #FCD16A; 
+}
+
+.svc-card:hover .svc-arrow { 
+    transform: translateX(4px); 
+}
+
+.svc-card .svc-desc, .svc-card h3, .svc-card .svc-learn { 
+    transition: color .25s ease; 
+}
+
+.svc-card .svc-arrow { 
+    transition: transform .25s ease; 
+}
+
+/* Social icon hover */
+.social-ic { 
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease; 
+}
+
+.social-ic:hover { 
+    background: #FCD16A; 
+    color: #0A0A0A; 
+    border-color: #FCD16A; 
+}
